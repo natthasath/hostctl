@@ -6,6 +6,11 @@ Hostctl is a Windows CLI for managing the system hosts file with tag-based organ
 ![platform](https://img.shields.io/badge/platform-windows-lightgrey)
 ![license](https://img.shields.io/github/license/natthasath/hostctl)
 
+<p align="center">
+  <img src="images/hostctl-overview.png" alt="Hostctl Overview" width="49%" />
+  <img src="images/hostctl-windows-11.png" alt="Hostctl Windows 11" width="49%" />
+</p>
+
 ### ✨ Features
 
 - List entries with tag filtering, sorting (`ip`, `name`, `tag`) and ascending/descending order
